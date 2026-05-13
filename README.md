@@ -52,13 +52,6 @@ I'm an **Analytics Engineer** at **OR Technologies Sdn Bhd** based in Kuala Lump
 
 ### 📊 GitHub Stats
 
-<!-- Paste the stats card URLs generated from https://gprm.itsvg.in below -->
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AfhamSaipulismi&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AfhamSaipulismi&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AfhamSaipulismi&theme=tokyonight&hide_border=true" />
 </p>
