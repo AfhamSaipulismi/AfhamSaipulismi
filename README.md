@@ -50,14 +50,6 @@ I'm an **Analytics Engineer** at **OR Technologies Sdn Bhd** based in Kuala Lump
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AfhamSaipulismi&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 📚 Latest Publication
 
 **Enhancing Student Interest in Mathematics through Game-Based Learning**  
